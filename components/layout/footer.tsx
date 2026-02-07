@@ -57,7 +57,7 @@ export function Footer() {
                 <div className="pt-8 border-t border-slate-800 flex flex-col md:flex-row items-center justify-between gap-4 text-xs text-slate-500">
                     <p>&copy; {new Date().getFullYear()} RecruiterAI Inc. All rights reserved.</p>
                     <div className="flex gap-4">
-                        <span>Made with ❤️ in SF</span>
+                        <span>Made by Sahanashre</span>
                     </div>
                 </div>
             </Container>
